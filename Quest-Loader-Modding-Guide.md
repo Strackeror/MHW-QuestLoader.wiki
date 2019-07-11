@@ -2,8 +2,13 @@
 
 Just change the number in the file name for :
  - quest/questData_NNNNN.mib
- - common/text/quest/qNNNNN_eng.gmd
+ - common/text/quest/qNNNNN_***.gmd
 
 The new id has to be over 90000, it can have more than 5 digits.
+
+
+### Making a new monster
+
+
 
 
