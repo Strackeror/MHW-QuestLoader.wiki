@@ -8,7 +8,7 @@ The new id has to be over 90000, it can have more than 5 digits.
 
 
 ### Making a new monster
-
+(coming soon)
 
 
 
