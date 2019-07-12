@@ -25,6 +25,6 @@ I will assume you already have a correct custom quest that can spawn the origina
 4. Open the renamed sobj in a hex editor
 5. Find the first big block of 0xCD bytes
 ![image](https://user-images.githubusercontent.com/13065324/61147923-e77d7f80-a4dd-11e9-891a-d3c59fcf931b.png)
-6. Change the last 4 bytes to a value corresponding to your subspecies ID
+6. Change the last 4 bytes to a value corresponding to your subspecies ID (don't forget to convert it to hex)
 ![image](https://user-images.githubusercontent.com/13065324/61148016-20b5ef80-a4de-11e9-82bd-c6ec0f866131.png)
 7. Save your quest file in the app
