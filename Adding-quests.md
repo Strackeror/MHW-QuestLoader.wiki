@@ -1,4 +1,3 @@
-### Changing an existing custom quest to a new quest:
 
 Just change the number in the file name for :
  - quest/questData_NNNNN.mib
