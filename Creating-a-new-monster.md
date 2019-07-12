@@ -8,7 +8,7 @@
 
 ### Creating a subspecies
 
-1. Copy the entire monster folder (emxxx) from chunk files to the correct place in your new mod
+1. Copy the entire monster folder (emxxx) from chunk files to the correct place in your new mod  
 ![](https://user-images.githubusercontent.com/13065324/61146785-23631580-a4db-11e9-841a-278d8eff9485.png)
 2. Open the move-subspecies-script, and browse for the monster folder you copied
 3. Choose an id to copy the monster to, note that ID  
@@ -23,8 +23,8 @@ I will assume you already have a correct custom quest that can spawn the origina
 2. Quest sobj files are in 'quest/enemy/boss' copy the one you want to start from to your mod files
 3. Change the sobj id in the app, and rename your newly copied sobj to match
 4. Open the renamed sobj in a hex editor
-5. Find the first big block of 0xCD bytes
+5. Find the first big block of 0xCD bytes  
 ![image](https://user-images.githubusercontent.com/13065324/61147923-e77d7f80-a4dd-11e9-891a-d3c59fcf931b.png)
-6. Change the last 4 bytes to a value corresponding to your subspecies ID (don't forget to convert it to hex)
+6. Change the last 4 bytes to a value corresponding to your subspecies ID (don't forget to convert it to hex)  
 ![image](https://user-images.githubusercontent.com/13065324/61148016-20b5ef80-a4de-11e9-82bd-c6ec0f866131.png)
 7. Save your quest file in the app
