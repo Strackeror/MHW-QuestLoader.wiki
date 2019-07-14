@@ -9,6 +9,7 @@
 ### Creating a subspecies
 
 1. Copy the entire monster folder (emxxx) from chunk files to the correct place in your new mod  
+(If you're porting a mod replacing a monster, also add/replace the files from the mod on this step)
 ![](https://user-images.githubusercontent.com/13065324/61146785-23631580-a4db-11e9-841a-278d8eff9485.png)
 2. Open the move-subspecies-script, and browse for the monster folder you copied
 3. Choose an id to copy the monster to, note that ID  
