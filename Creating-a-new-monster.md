@@ -1,6 +1,6 @@
 ### Requirements
 
-1. the quest-sobj-script and move-subspecies utilities, downloadable on this github's [release page](https://github.com/Strackeror/MHW-QuestLoader/releases)
+1. the quest-sobj-script and move-subspecies utilities, downloadable over on [utility script releases](https://github.com/Strackeror/MHW-UtilityScripts/releases)
 2. A Hex editor
 3. Extracted chunk files, use MHWNoChunk or WorldChunkTool
 4. Experience with modding the game
